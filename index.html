@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>📚 Library Management System</h2>
+        <p>Manage your library easily</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Dashboard -->
+        <h2>Dashboard</h2>
+
+        <div class="stats">
+            <div class="card">
+                <h3>Total Books</h3>
+                <h1 id="totalBooks">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>Available Books</h3>
+                <h1 id="availableBooks">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>Borrowed Books</h3>
+                <h1 id="borrowedBooks">0</h1>
+            </div>
+        </div>
+
+        <!-- Add Book -->
+        <section>
+            <h2>Add New Book</h2>
+
+            <form id="bookForm">
+                <input type="text" id="bookName"
+                    placeholder="Book Name" required>
+
+                <input type="text" id="author"
+                    placeholder="Author Name" required>
+
+                <input type="text" id="category"
+                    placeholder="Book Category" required>
+
+                <input type="number" id="quantity"
+                    placeholder="Quantity" min="1" required>
+
+                <button type="submit">Add Book</button>
+            </form>
+        </section>
+
+        <!-- Book List -->
+        <section>
+            <h2>Book List</h2>
+
+            <input type="text" id="search"
+                placeholder="Search book or author...">
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Book Name</th>
+                            <th>Author</th>
+                            <th>Category</th>
+                            <th>Available</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="bookTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Issue Book -->
+        <section>
+            <h2>Issue Book</h2>
+
+            <form id="issueForm">
+                <select id="issueBook" required>
+                    <option value="">Select Book</option>
+                </select>
+
+                <input type="text" id="studentName"
+                    placeholder="Student Name" required>
+
+                <button type="submit">Issue Book</button>
+            </form>
+        </section>
+
+        <!-- Issued Books -->
+        <section>
+            <h2>Issued Books</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student Name</th>
+                            <th>Book Name</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="issuedTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Library Management System | College Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
